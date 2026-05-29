@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stopwatch Web Application</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>⏱ Stopwatch Web Application</h1>
+
+        <div class="time" id="display">
+            00:00:00
+        </div>
+
+        <div class="buttons">
+            <button class="start" onclick="startWatch()">Start</button>
+            <button class="pause" onclick="pauseWatch()">Pause</button>
+            <button class="reset" onclick="resetWatch()">Reset</button>
+            <button class="lap" onclick="recordLap()">Lap</button>
+        </div>
+
+        <ul id="laps"></ul>
+
+    </div>
+
+    <div class="description">
+        <h2>Project Overview</h2>
+        <p>
+            To build a stopwatch web application, you can use HTML, CSS,
+            and JavaScript. HTML structures the elements of the application,
+            CSS provides modern styling and visual appeal, while JavaScript
+            manages the stopwatch functionality such as starting, pausing,
+            resetting, and recording lap times.
+        </p>
+
+        <p>
+            With these technologies and functionalities, users can accurately
+            measure and record time intervals through an interactive and
+            user-friendly interface.
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
